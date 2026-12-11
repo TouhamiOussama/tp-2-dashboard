@@ -6,11 +6,84 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <script defer src="js/dashboard.js"></script>
 </head>
 
-<body>
-    <h1>Hey this is the dashboard</h1>
+<body class="page-dashboard">
+    <header>
+        <h1>My Dashboard</h1>
+        <div class="header-menu">
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-list-item"><a class="link-item" href="">Feature 1</a></li>
+                    <li class="nav-list-item"><a class="link-item" href="">Feature 2</a></li>
+                    <li class="nav-list-item"><a class="link-item" href="">Feature 3</a></li>
+                    <li class="nav-list-item"><a class="link-item" href="">Feature 4</a></li>
+                </ul>
+            </nav>
+            <a class="btn-logout" href="login.html">Log out</a>
+        </div>
+    </header>
+    <main>
+        <div class="cards-container">
+            <div class="card">
+                <h2>Etudiants</h2>
+                <p>124</p>
+            </div>
+            <div class="card">
+                <h2>Présence</h2>
+                <p>92 %</p>
+            </div>
+            <div class="card">
+                <h2>Moyenne</h2>
+                <p>13.4</p>
+            </div>
+            <div class="card">
+                <h2>Tp Rendus</h2>
+                <p>87 %</p>
+            </div>
+        </div>
+        <div class="graphs">
+            <div class="graphique">
+                <canvas id="graph-inscriptions"></canvas>
+            </div>
+            <div class="graphique">
+                <canvas id="graph-filieres"></canvas>
+            </div>
+        </div>
+        <table>
+            <caption>Dérnier Inscriptions</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Nom</th>
+                    <th scope="col">Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lorem1</td>
+                    <td>Lorem1@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Lorem2</td>
+                    <td>Lorem2@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Lorem3</td>
+                    <td>Lorem3@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Lorem4</td>
+                    <td>Lorem4@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Lorem5</td>
+                    <td>Lorem5@gmail.com</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
 </body>
 
 </html>
